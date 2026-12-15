@@ -91,6 +91,6 @@
     "webpack-cli": "^4.10.0"
   },
   "dependencies": {
-    "semver": "^7.6.0"
+    "semver": "^7.8.6"
   }
 }
